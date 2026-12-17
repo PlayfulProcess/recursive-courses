@@ -21,11 +21,16 @@ _collection.json                          ← index of all courses
 courses/<slug>/course.mdx                 ← the course content
 ```
 
-## How it's used
+## How it's used (Dec 17 2026)
 
-- **tarot.recursive.eco** fetches course MDX directly from `raw.githubusercontent.com`
-- **recursive.eco Library Assistant** reads `_collection.json` + individual MDX to answer course questions
-- Any site can render MDX from the raw URL — no API, no auth
+This repo now holds one course, *Build a tarot deck with Claude*. The other courses moved into
+the repos of their subjects as grammars, read in recursive.eco's Play view: the tarot courses in
+[recursive-tarot](https://github.com/PlayfulProcess/recursive-tarot) (`tarot/*-course/`) since
+Oct 23 2026, and the AI and learning courses in
+[recursive-learning](https://github.com/PlayfulProcess/recursive-learning).
+
+- The recursive.eco assistant can still read a course here by its slug (its `get_course` tool).
+- Any site can render the MDX from the raw URL: no API, no auth.
 
 ## License
 
